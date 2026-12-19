@@ -2,7 +2,12 @@
   "name": "b13/content-sync",
   "type": "typo3-cms-extension",
   "description": "Content Sync - Sync Database Tables and Files between two TYPO3 Installations",
-  "homepage": "https://b13.com",
+  "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=content-sync",
+  "support": {
+    "docs": "https://github.com/b13/content-sync#readme",
+    "source": "https://github.com/b13/content-sync",
+    "issues": "https://github.com/b13/content-sync/issues"
+  },
   "license": [
     "GPL-2.0-or-later"
   ],

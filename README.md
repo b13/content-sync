@@ -50,3 +50,12 @@ Ensure to have your scheduler set up.
 ## License
 
 As TYPO3 Core, _content_sync_ is licensed under GPL2 or later.
+
+## Credits
+
+This extension is maintained by [b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=content-sync), Stuttgart, Germany.
+
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=content-sync)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
